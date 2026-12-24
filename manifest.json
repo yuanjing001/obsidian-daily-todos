@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-daily-todos",
+  "name": "Obsidian Daily Todos",
+  "version": "1.0",
+  "minAppVersion": "1.0",
+  "description": "在日记中管理每日的待办事项，自动将昨日未完成的待办事项移动到今日的对应分类下",
+  "isDesktopOnly": false
+}
+
+

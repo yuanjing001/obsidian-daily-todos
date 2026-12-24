@@ -1,0 +1,6 @@
+{
+  "templateHeading": "### 📌 其他",
+  "deleteOnComplete": true,
+  "removeEmptyTodos": true,
+  "rolloverChildren": true
+}
